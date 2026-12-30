@@ -1,7 +1,7 @@
-import { useOpnion } from "../store"
+import { useOpinion } from "../store"
 
 const Statistics = () => {
-  const {good, bad, neutral } = useOpnion()
+  const {good, bad, neutral } = useOpinion()
   const all = good + bad + neutral
 
   if(all === 0) {

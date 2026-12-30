@@ -14,5 +14,5 @@ const useOpinionStore = create(set => ({
   })),
 }))
 
-export const useOpnion = () => useOpinionStore(state => state.opinion);
-export const useOpnionFunc = () => useOpinionStore(state => state.increment);
+export const useOpinion = () => useOpinionStore(state => state.opinion);
+export const useOpinionFunc = () => useOpinionStore(state => state.increment);

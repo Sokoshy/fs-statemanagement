@@ -1,7 +1,7 @@
-import { useOpnionFunc } from "../store"
+import { useOpinionFunc } from "../store"
 
 const Buttons = () => {
-  const increment = useOpnionFunc()
+  const increment = useOpinionFunc()
 
   return (
     <div>
