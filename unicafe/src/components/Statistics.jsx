@@ -3,15 +3,6 @@ import { useOpinion } from "../store"
 const Statistics = () => {
   const {good, bad, neutral } = useOpinion()
   const all = good + bad + neutral
-
-  if(all === 0) {
-    return (
-       <div>
-        <h2>Statistics</h2>
-        <p>No feedback given</p>
-      </div>
-    )
-  }
   const average = (good - bad) / all
   const positive = good / all * 100
 
@@ -24,8 +15,8 @@ const Statistics = () => {
           <tr><td>neutral</td><td>{neutral}</td></tr>
           <tr><td>bad</td><td>{bad}</td></tr>
           <tr><td>all</td><td>{all}</td></tr>
-          <tr><td>average</td><td>{average}</td></tr>
-          <tr><td>positive</td><td>{positive} %</td></tr>
+          <tr><td>average</td><td>{average || 0}</td></tr>
+          <tr><td>positive</td><td>{positive || 0} %</td></tr>
         </tbody>
       </table>
     </div>
