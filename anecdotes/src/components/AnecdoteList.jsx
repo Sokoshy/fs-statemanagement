@@ -1,6 +1,6 @@
 import { useAnecdotes, useAnecdotesActions } from "../store";
 
-const Anecdote = () => {
+const AnecdoteList = () => {
   const anecdotes = useAnecdotes()
   const { incrVote } = useAnecdotesActions()
 
@@ -19,4 +19,4 @@ const Anecdote = () => {
   )
 }
 
-export default Anecdote
+export default AnecdoteList
